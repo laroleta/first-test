@@ -1,0 +1,1 @@
+I am learning software development with Claude and Git.
